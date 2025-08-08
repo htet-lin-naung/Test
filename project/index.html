@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gradient NavBar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+  window.addEventListener('load', () => {
+    window.history.replaceState(null, '', window.location.pathname);
+    window.scrollTo(0, 0);
+  });
+</script>
+<body>
+  <header class="navbar">
+    <div class="logo"> 
+      <img src="images/logo.png" alt="logo">
+      <span>znisa</span>
+    </div>
+
+    <nav class="menu">
+      <a href="#" class="home-btn"><span class="home-icon">🏠</span></a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact me</a>
+    </nav>
+
+    <div class="actions">
+      <button class="btn-gradient">Hire me</button>
+      <button class="btn-circle">👤</button>
+    </div>
+  </header>
+
+  <div class="slider">
+    <div class="slides">
+      <div class="slide">
+        <img src="images/framer.png" alt="Slide 1">
+        <div class="text-overlay">
+          <h1>I design and build clean websites</h1>
+          <p>I craft elegant and user-friendly interfaces that blend creativity and usability. Let’s bring your next idea to life.</p>
+          <button>Hire me</button>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/webflow.png" alt="Slide 2">
+      </div>
+      <div class="slide">
+        <img src="images/figma.png" alt="Slide 3">
+      </div>
+      <div class="slide">
+        <img src="images/notion.png" alt="Slide 4">
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee-wrapper">
+  <marquee class="marquee">
+    <span>Framer</span>
+    <span class="icon">✶</span>
+    <span>Webflow</span>
+    <span class="icon">✶</span>
+    <span>Figma</span>
+    <span class="icon">✶</span>
+    <span>Notion</span>
+    <span class="icon">✶</span>
+  </marquee>
+</div>
+
+<h2 id="about">My process to design ✦</h2>
+
+<div class="timeline">
+
+    <div class="step" data-step="1">
+      <div class="icon3"><div class="icon2"></div></div>
+      <h3>Step 1: Product design Research</h3>
+      <p>This initial step involves a systematic and thorough exploration of the market landscape, user needs, and existing solutions.</p>
+      <a href="#" class="button">See Examples</a>
+    </div>
+
+    <div class="step" data-step="2">
+      <div class="icon3"><div class="icon2" style="clip-path: polygon(50% 40%, 80% 100%, 20% 100%)"></div></div>
+      <h3>Step 2: UI design in figma</h3>
+      <p>This initial step involves a systematic and thorough exploration of the market landscape, user needs, and existing solutions.</p>
+    </div>
+
+    <div class="step" data-step="3">
+      <div class="icon3"><div class="icon2" style="clip-path: polygon(60% 50%, 0% 20%, 0% 80%)"></div></div>
+      <h3>Step 1: No-code develop in webflow</h3>
+      <p>This initial step involves a systematic and thorough exploration of the market landscape, user needs, and existing solutions.</p>
+    </div>
+
+  </div>
+
+  <h2 id="projects">Some Featured projects ✦</h2>
+
+  <div class="projects">
+    <div class="project-card">
+      <div class="project-image"></div>
+      <div class="project-info">
+        <div class="circle-number">1</div>
+        <div class="project-title">Project 1</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image" style="background: linear-gradient(135deg, #f6c976, #8b75f4);"></div>
+      <div class="project-info">
+        <div class="circle-number">2</div>
+        <div class="project-title">Project 2</div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image"></div>
+      <div class="project-info">
+        <div class="circle-number">3</div>
+        <div class="project-title">Project 3</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Client testimonials ✦</h2>
+
+  <div class="testimonials">
+    <div>
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="avatar"></div>
+          <div class="client-info">
+            <strong>Client Name .</strong>
+            <span>Product designer</span>
+          </div>
+          <div class="quote">“</div>
+        </div>
+        <p class="testimonial-text">
+          s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+        </p>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="avatar"></div>
+          <div class="client-info">
+            <strong>Client Name .</strong>
+            <span>Product designer</span>
+          </div>
+          <div class="quote">“</div>
+        </div>
+        <p class="testimonial-text">
+          s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+        </p>
+      </div>
+    </div>
+
+    <div>
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="avatar"></div>
+          <div class="client-info">
+            <strong>Client Name .</strong>
+            <span>Product designer</span>
+          </div>
+          <div class="quote">“</div>
+        </div>
+        <p class="testimonial-text">
+          s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+        </p>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <div class="avatar"></div>
+          <div class="client-info">
+            <strong>Client Name .</strong>
+            <span>Product designer</span>
+          </div>
+          <div class="quote">“</div>
+        </div>
+        <p class="testimonial-text">
+          s simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="contact">Have idea about project? ✦</h2>
+
+  <section class="project-section">
+    <div class="project-text">
+      <p>
+        I craft elegant and user-friendly interfaces that blend creativity and usability. Let’s bring your next idea to life.
+      </p>
+      <button class="gradient-btn">Send us a message</button>
+    </div>
+
+    <div class="project-graphic">
+      <div class="star"></div>
+    </div>
+  </section>
+</body>
+
+<footer class="navbar">
+    <div class="logo"> 
+      <img src="images/logo.png" alt="logo">
+      <span>znisa</span>
+    </div>
+
+    <nav class="menu">
+      <a href="#" title="X">✖️</a>
+      <a href="#" title="Dribbble">🏀</a>
+      <a href="#" title="Instagram">📸</a>
+      <a href="#" title="Facebook">📘</a>
+    </nav>
+
+    <div class="actions">
+      <button class="btn-gradient">Hire me</button>
+      <button class="btn-circle">👤</button>
+    </div>
+  </footer>
+</html>
